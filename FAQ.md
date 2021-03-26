@@ -5,3 +5,6 @@
 > **What platforms can I play GAME on?**<br>
 - We plan on supporting Windows, Mac, Linux, and Web.
 
+> **How many people are on your team for this project?**<br>
+- Five from class and one friend for help. Total six!
+
