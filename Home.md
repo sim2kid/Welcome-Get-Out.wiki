@@ -5,12 +5,8 @@ Links:
 
 [Home](https://github.com/sim2kid/GAME)
 
-[Team Member](https://github.com/sim2kid/GAME/wiki/Team-Member)
-
 [Process Journal](https://github.com/sim2kid/GAME/wiki/Process-Journal)
 
 [FAQ](https://github.com/sim2kid/GAME/wiki/FAQ)
 
 [Screenshots](https://github.com/sim2kid/GAME/wiki/Screenshots)
-
-[Download](https://github.com/sim2kid/GAME/wiki/Download)
