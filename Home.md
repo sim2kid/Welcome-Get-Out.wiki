@@ -7,7 +7,7 @@ Links:
 
 [Manifesto](https://github.com/sim2kid/GAME/wiki/Manifesto)
 
-[Teammember](https://github.com/sim2kid/GAME/wiki/Teammember)
+[Team Member](https://github.com/sim2kid/GAME/wiki/Team-Member)
 
 [Process Journal](https://github.com/sim2kid/GAME/wiki/Process-Journal)
 
