@@ -3,7 +3,7 @@ Welcome to the GAME wiki!
 
 Links:
 
-[Home](https://github.com/sim2kid/GAME/wiki)
+[Home](https://github.com/sim2kid/GAME)
 
 [Manifesto](https://github.com/sim2kid/GAME/wiki/Manifesto)
 
