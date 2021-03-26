@@ -15,4 +15,4 @@ Links:
 
 [Screenshots](https://github.com/sim2kid/GAME/wiki/Screenshots)
 
-[Downloads](https://github.com/sim2kid/GAME/wiki/Downloads)
+[Download](https://github.com/sim2kid/GAME/wiki/Download)
